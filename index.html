@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1aad19" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <title>健身动作库</title>
+</head>
+<body>
+  <!-- 顶部栏 -->
+  <header class="topbar">
+    <span class="back" id="backBtn">‹</span>
+    <span class="title" id="topTitle">健身动作库</span>
+    <span class="back" style="visibility:hidden">‹</span>
+  </header>
+
+  <!-- 首页 -->
+  <section class="page" id="pageHome">
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="搜索动作 / 器材 / 目标肌肉" />
+    </div>
+
+    <div class="cache-bar">
+      <div class="cache-info">
+        <div class="cache-title">离线缓存</div>
+        <div class="cache-sub" id="cacheSub">已缓存 0 个动画</div>
+      </div>
+      <button class="cache-btn" id="cacheAllBtn">缓存全部</button>
+    </div>
+
+    <div class="grid" id="catGrid"></div>
+    <div class="results" id="searchResults" hidden></div>
+  </section>
+
+  <!-- 列表页 -->
+  <section class="page" id="pageList" hidden>
+    <div class="list" id="listContainer"></div>
+  </section>
+
+  <!-- 详情页 -->
+  <section class="page" id="pageDetail" hidden>
+    <div class="detail" id="detailContainer"></div>
+  </section>
+
+  <!-- 筛选浮层入口 -->
+  <div class="tabbar">
+    <div class="tab active" data-tab="home">首页</div>
+    <div class="tab" data-tab="filter">筛选</div>
+  </div>
+
+  <!-- 筛选页 -->
+  <section class="page" id="pageFilter" hidden>
+    <div class="filter-head">
+      <select id="eqSelect"></select>
+      <span id="filterTotal" class="filter-total"></span>
+    </div>
+    <div class="list" id="filterList"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

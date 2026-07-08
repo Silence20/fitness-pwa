@@ -1,0 +1,11 @@
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 本地运行脚本（部署到 Vercel 不需要）
+server.js
+启动.bat
+
+# 编辑器
+.vscode/

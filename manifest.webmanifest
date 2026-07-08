@@ -1,0 +1,13 @@
+{
+  "name": "健身动作库",
+  "short_name": "健身库",
+  "description": "1324 个健身动作，中文说明，可离线",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1aad19",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
